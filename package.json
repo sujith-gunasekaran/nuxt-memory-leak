@@ -1,0 +1,33 @@
+{
+  "name": "nuxt-ssr-memory-leak-reproduction",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "start": "node .output/server/index.mjs",
+    "mock-backend": "node mock-backend/server.js",
+    "load-test": "node load-test/test.js",
+    "load-test:light": "node load-test/test.js --duration=5 --rps=10",
+    "load-test:heavy": "node load-test/test.js --duration=240 --rps=60"
+  },
+  "devDependencies": {
+    "nuxt": "3.2.3",
+    "vite": "3.0.4"
+  },
+  "dependencies": {
+    "@artmizu/nuxt-prometheus": "^2.5.2",
+    "@pinia/nuxt": "^0.4.7",
+    "axios": "^0.27.2",
+    "express": "^4.18.2",
+    "pinia": "^2.0.23",
+    "vue": "^3.2.37"
+  },
+  "engines": {
+    "node": "18"
+  }
+}
+
